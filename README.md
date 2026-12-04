@@ -1,98 +1,70 @@
-# 👋 Hola, soy Richard Ruiz
+# Richard Ruiz
 
-### Especialista en Marketing Digital y Redes Sociales · IA aplicada · Automatización con Linux
+Sistemas de creativos Meta Ads con IA y automatización en Python.
 
-> 📍 Caracas, Venezuela · Español nativo · Inglés B1 (lectura técnica) · Abierto a proyectos remotos de **AI Training**
+Caracas, Venezuela · trabajo remoto · español nativo, inglés B1 escrito.
 
----
+Trabajo en la intersección de producción de contenido, pauta y código: el brief entra por un lado y sale como pieza publicada y campaña medida por conversación, no por impresiones.
 
-## 🙋 Sobre mí
+## Qué hago
 
-Soy **especialista en marketing digital y redes sociales** (diplomado, 130 horas académicas — ISUM) y desde 2024 trabajo con negocios locales —óptica, veterinaria y fisioterapia— creando contenido, gestionando redes y corriendo campañas en **Meta Ads y Google Ads**.
+- Opero un pipeline propio en Python + FFmpeg que convierte un brief y sus referencias en variantes verticales en español e inglés, con subtítulos incrustados.
+- Diseño y optimizo campañas de Meta Ads orientadas a conversaciones de WhatsApp, con reporte de costo por conversación.
+- Automatizo tareas en Python con FastAPI, SQLite, Docker y APIs de terceros, para que la operación diaria no dependa de trabajo manual repetido.
 
-También me apasiona exprimir la tecnología: uso a diario asistentes de IA (**ChatGPT, Claude, DeepSeek, Qwen**), construyo pequeñas herramientas web con ayuda de IA (**React + TypeScript**) y convertí mi laptop con **Linux (Xubuntu)** en una estación de trabajo a mi medida, con scripts y automatizaciones.
+## Caso medido
 
-Me interesa especialmente el **AI training**: escribir prompts, evaluar respuestas de modelos y crear/curar datos de calidad en español.
+Caso Erika Terapias, Salud y Spa (Cartagena, Colombia). Proyecto familiar autorizado, campaña de noviembre de 2026. Las cifras salen de un export de Meta Ads con fecha de corte.
 
----
+| Métrica | Resultado |
+| --- | --- |
+| Conversaciones de WhatsApp | 30 |
+| Costo por conversación | 0,24 USD |
+| Costo frente al inicio de mes | -75,6% |
+| Volumen con el mismo presupuesto | 4,3x |
 
-## 🛠️ ¿Qué sé hacer?
+La cuenta acumula 31 campañas y 361 conversaciones desde enero de 2025. En paralelo analicé 153 piezas de TikTok, con 3,77% de engagement.
 
-**📈 Marketing digital**
-- Estrategia de redes sociales y calendarios de contenido
-- Campañas de **Meta Ads** y **Google Ads** (creación, testeo, optimización)
-- **SEO**: investigación de palabras clave y optimización on-page
-- Producción de video corto: **Reels, TikTok, Stories**
-- Reportes mensuales con métricas y análisis
+Alcance del dato: no hay desglose por creativo ni registro de citas. La pauta es del cliente y se reporta desde su cuenta.
 
-**🤖 IA aplicada**
-- **Prompt engineering** y uso avanzado de ChatGPT, Claude, DeepSeek y Qwen
-- Evaluación crítica de textos generados por IA (precisión, tono, instrucciones)
-- Desarrollo web asistido por IA (React, TypeScript, Tailwind)
+## Cómo encaro un proyecto
 
-**💻 Tecnología / Linux**
-- Xubuntu, terminal (Bash), VS Code, Git/GitHub
-- Automatización con scripts y personalización del escritorio
-- Diagnóstico de redes y resolución de problemas
+1. Brief, referencias y objetivo de negocio.
+2. Guion y variantes por idioma, pensadas para formato vertical.
+3. Producción con Python + FFmpeg y revisión de subtítulos.
+4. Publicación, pauta hacia WhatsApp y reporte de costo por conversación.
 
----
+## Proyectos
 
-## 📈 Caso destacado — Óptica Hams (gestión de redes, 2024)
+### jairsystem
 
-Resultados medibles en un solo mes (reporte enero–febrero):
+Sistema propietario que opero como servicio. No se distribuye como repositorio.
 
-- **16K+ visualizaciones** combinadas entre plataformas
-- **12K vistas en TikTok** (9.2K usuarios únicos, 72.5% audiencia nueva)
-- **10K seguidores** en Instagram (hito alcanzado durante mi gestión)
-- Embudo **TikTok (descubrimiento) → Instagram (conversión)** con 4 consultas directas de venta
+### ReviewSense AI
 
----
+API en FastAPI + DeepSeek + Pydantic para analizar lotes de 1 a 100 reseñas. Devuelve el análisis estructurado y validado por modelo de datos.
 
-## 🌱 ¿Qué estoy aprendiendo?
+### farmacia-caso-estudio
 
-- **Git y GitHub** a fondo (¡este portafolio es la práctica! 😄)
-- **Python y TypeScript** para automatización
-- **Evaluación de IA** (flujos de AI training)
-- **Inglés** conversacional (construyendo sobre el B1)
+Inventario offline auditable en Python + SQLite. Libro mayor inmutable, rotación FEFO, despliegue por USB, pruebas automatizadas y pruebas E2E.
 
----
+### jair-digital-systems
 
-## 📂 Proyectos
+Portafolio web en React + Vite con los casos y la información de contacto.
 
-### 🗂️ Content Planner Web App (React 19 · TypeScript · Tailwind · Vite)
-Herramienta web de planificación de campañas y embudo de conversión
-**Reels → Stories → DM**, construida para cliente de óptica con desarrollo asistido por IA.
+### ads-editorial-kit
 
-`#react` `#typescript` `#tailwind` `#vibecoding`
+Método editorial interno: brief, guion, checklist, comandos FFmpeg y estructura de campaña.
 
-### 🧮 Control de Inventarios (Excel)
-Sistema de control de inventario para farmacia, diseñado con flujo de trabajo asistido por IA.
+## Stack
 
-`#excel` `#automatización`
+Python · FFmpeg · FastAPI · SQLite · Docker · DeepSeek · Meta Ads · Linux
 
-### 🖥️ Kit-Jair — Mi estación Linux personalizada
-Scripts y configuración para dejar Xubuntu a mi gusto:
-- Franja de noticias personalizada (conky): clima de Caracas, deportes y más
-- **Waydroid** a demanda (Android en Linux) con scripts de encendido/apagado y modo cine
-- Cambio de tema claro/oscuro y rotación de fondos con un comando
-- Kit de migración: scripts y configs para restaurar todo en una PC nueva
+## Contacto
 
-`#bash` `#linux` `#xfce` `#automatización`
-
-### 🔍 Diagnóstico de mi red doméstica
-- Monitoreo de latencia por ping para descubrir por qué se trababa el streaming del Fire TV
-- Identifiqué que un dispositivo lejano saturaba el router y documenté la solución
-
-`#redes` `#troubleshooting`
+- LinkedIn: https://www.linkedin.com/in/richardruizdigital/
+- Portafolio: repositorio `jair-digital-systems` (sitio en preparación, sin URL pública todavía).
 
 ---
 
-## 📬 Contacto
-
-- 💼 [LinkedIn — richardruizdigital](https://www.linkedin.com/in/richardruizdigital/)
-- 📧 Jruizrichard@gmail.com
-- 🐙 GitHub: [@Jairvibescoding](https://github.com/Jairvibescoding)
-
----
-
-> ⭐ Este README es también mi carta de presentación para proyectos de **AI training en español**.
+Las cifras de este perfil vienen de un export de Meta Ads con fecha de corte y no se publican montos del cliente.
