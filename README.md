@@ -50,7 +50,7 @@ Inventario offline auditable en Python + SQLite. Libro mayor inmutable, rotació
 
 ### jair-digital-systems
 
-Portafolio web en React + Vite con los casos y la información de contacto.
+Portafolio web en React + Vite con los casos y la información de contacto. En vivo: https://jair-digital-systems.netlify.app
 
 ### ads-editorial-kit
 
@@ -63,7 +63,7 @@ Python · FFmpeg · FastAPI · SQLite · Docker · DeepSeek · Meta Ads · Linux
 ## Contacto
 
 - LinkedIn: https://www.linkedin.com/in/richardruizdigital/
-- Portafolio: repositorio `jair-digital-systems` (sitio en preparación, sin URL pública todavía).
+- Portafolio: https://jair-digital-systems.netlify.app
 
 ---
 
